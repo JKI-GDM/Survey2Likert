@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "FAIR Diverging Likert Plot Function and Application Script"
+authors:
+  - family-names: "Möller"
+    given-names: "Markus"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "Julius Kühn-Institut"
+    email: "markus.moeller@julius-kuehn.de"
+  - name: "AI Assistant"
+    alias: "AI Assistant"
+repository-code: "https://gitea.julius-kuehn.de/markus.moeller/Survey2Likert/"
+url: "https://gitea.julius-kuehn.de/markus.moeller/Survey2Likert/"
+license: MIT
+version: "1.0.5"
+date-released: "2025-08-22"
+keywords:
+  - "likert"
+  - "visualization" 
+  - "survey"
+  - "diverging"
+  - "clean"
+  - "FAIR"
+  - "R"
+  - "ggplot2"
+  - "research software"
+  - "digital soil mapping"
+  - "geospatial analysis"
+abstract: "A FAIR4RS-compliant R implementation of a clean diverging Likert plot function with corrected participant calculations and integrated N/A support. The package includes both the core function (LikertPlotR.R) and an application script (Apply_LikertPlotR.R) for batch processing of survey data visualization."
+programming-languages:
+  - R
+dependencies:
+  - "ggplot2 >= 3.3.0"
+  - "dplyr >= 1.0.0" 
+  - "tidyr >= 1.1.0"
+  - "scales >= 1.1.0"
+  - "RColorBrewer"
+references:
+  - type: article
+    title: "Publishing research code FAIR – a roadmap"
+    authors:
+      - name: "FAIRagro Data Steward Team"
+    date-released: "2025-01-31"
+    doi: "10.5281/zenodo.14772749"
+    url: "https://zenodo.org/records/14772749"
+  - type: article
+    title: "The FAIR Guiding Principles for scientific data management and stewardship"
+    authors:
+      - family-names: "Wilkinson"
+        given-names: "Mark D."
+    journal: "Scientific Data"
+    volume: 3
+    year: 2016
+    doi: "10.1038/sdata.2016.18"
+contact:
+  - family-names: "Möller"
+    given-names: "Markus"
+    email: "markus.moeller@julius-kuehn.de"
+    affiliation: "Julius Kühn-Institut"
+preferred-citation:
+  type: software
+  title: "FAIR Diverging Likert Plot Function and Application Script"
+  authors:
+    - family-names: "Möller"
+      given-names: "Markus"
+      orcid: "https://orcid.org/0000-0000-0000-0000"
+      affiliation: "Julius Kühn-Institut"
+    - name: "AI Assistant"
+  version: "1.0.5"
+  date-released: "2025-08-22"
+  url: "https://gitea.julius-kuehn.de/markus.moeller/Survey2Likert/"

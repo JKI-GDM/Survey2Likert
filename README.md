@@ -1,2 +1,171 @@
-# Survey2Likert
+# FAIR Diverging Likert Plot Function & Application
 
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![R](https://img.shields.io/badge/R-%3E%3D4.0-brightgreen.svg)](https://www.r-project.org/)
+[![FAIR](https://img.shields.io/badge/FAIR-compliant-green.svg)](https://zenodo.org/records/14772749)
+
+This repository provides a **FAIR4RS-compliant R implementation** for creating clean diverging Likert plot visualizations with corrected participant calculations and integrated N/A value handling. The implementation follows the roadmap for FAIR research code publication as outlined in [Zenodo 14772749](https://zenodo.org/records/14772749).
+
+## Repository Contents
+
+- **`LikertPlotR.R`**: Core R function for creating clean diverging Likert plots with enhanced participant calculation accuracy and integrated N/A support
+- **`Apply_LikertPlotR.R`**: Application script demonstrating batch processing of survey CSV files with automatic plot generation and participant diagnostics
+- **`INPUT/`**: Directory containing example survey data files in CSV format
+- **`LICENSE`**: MIT License file
+- **`CITATION.cff`**: Citation File Format metadata for proper software citation
+
+## Features
+
+### FAIR Principles Compliance
+
+This software implementation adheres to FAIR principles for research software:
+
+- **Findable**: Comprehensive metadata, persistent identifiers, and clear documentation
+- **Accessible**: MIT open-source license with public repository access
+- **Interoperable**: Standards-compliant R code with semantic versioning and detailed parameter documentation
+- **Reusable**: Complete usage examples, dependency specifications, and transparent methodology
+
+### Core Functionality
+
+- Clean diverging stacked bar charts without cluttered bar labels
+- Accurate participant count calculation: `(total_responses + total_na) / num_statements`
+- Enhanced category names displaying N/A counts: `"Statement (N/A: X)"`
+- Flexible color schemes using RColorBrewer palettes
+- Automatic plot saving with publication-ready quality (300 DPI)
+- Comprehensive input validation and error handling
+
+## Quick Start
+
+### Prerequisites
+
+- R ≥ 4.0
+- Required packages (auto-installed if missing):
+  - `ggplot2` ≥ 3.3.0
+  - `dplyr` ≥ 1.0.0
+  - `tidyr` ≥ 1.1.0
+  - `scales` ≥ 1.1.0
+  - `RColorBrewer`
+
+### Installation
+
+```r
+# Install required packages
+install.packages(c("ggplot2", "dplyr", "tidyr", "scales", "RColorBrewer"))
+
+# Clone or download this repository
+# Load the function
+source("LikertPlotR.R")
+```
+
+### Basic Usage
+
+```r
+# Load survey data (CSV format with columns: Opinion, 1, 2, 3, 4, 5, N/A)
+data <- read.csv("INPUT/10-UserNeeds.csv", sep = ";", stringsAsFactors = FALSE, check.names = FALSE)
+
+# Create Likert plot
+p <- likert_plot(
+  data = data,
+  plot_title = "User Needs Survey Results",
+  base_size = 14,
+  color_name = "Spectral",
+  save_path = "OUTPUT/UserNeeds_Plot.png"
+)
+
+# Display plot
+print(p)
+```
+
+### Batch Processing Example
+
+```r
+# Run the application script for multiple files
+source("Apply_LikertPlotR.R")
+```
+
+## Data Format Requirements
+
+Your CSV files should follow this structure:
+
+```csv
+Opinion,1,2,3,4,5,N/A
+Statement A,4,7,13,9,24,19
+Statement B,9,12,8,17,16,14
+Statement C,14,7,16,8,13,18
+```
+
+Where:
+- `Opinion`: Text description of each survey statement
+- `1-5`: Likert scale response counts (1=Strongly Disagree, 5=Strongly Agree)
+- `N/A`: Count of non-responses for each statement
+
+## Function Parameters
+
+### `likert_plot()` Parameters
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| `data` | data.frame | - | Survey data with opinions as rows and Likert categories as columns |
+| `opinion_col` | character | `"Opinion"` | Column name containing statement identifiers |
+| `categories` | character vector | `c("1","2","3","4","5")` | Column names for Likert scale categories |
+| `na_col` | character | `NULL` | Column name for N/A responses (auto-detected) |
+| `category_labels` | character vector | Strongly Disagree/Agree | Custom labels for categories |
+| `color_name` | character | `"Spectral"` | RColorBrewer palette name |
+| `plot_title` | character | `"Likert Scale Analysis"` | Main plot title |
+| `subtitle` | character | `NULL` | Custom subtitle (auto-generates participant count) |
+| `width` | numeric | `14` | Plot width in inches |
+| `height` | numeric | `10` | Plot height in inches |
+| `save_path` | character | `NULL` | File path to save the plot |
+| `base_size` | numeric | `14` | Base font size for theme |
+
+## FAIR Metadata
+
+The repository includes embedded FAIR metadata accessible through:
+
+```r
+source("LikertPlotR.R")
+metadata <- get_fair_metadata()
+print(metadata)
+```
+
+## Citation
+
+Please cite this software when using it in research or academic work. The repository includes a `CITATION.cff` file for easy citation:
+
+**APA Style:**
+Möller, M., & AI Assistant. (2025). *FAIR Diverging Likert Plot Function and Application Script* (Version 1.0.5) [Computer software]. https://gitea.julius-kuehn.de/markus.moeller/Survey2Likert/
+
+**BibTeX:**
+```bibtex
+@software{moeller_fair_2025,
+  author = {Möller, Markus},
+  title = {{FAIR Diverging Likert Plot Function and Application Script}},
+  url = {https://gitea.julius-kuehn.de/markus.moeller/Survey2Likert/},
+  version = {1.0.5},
+  date = {2025-08-22},
+  license = {MIT}
+}
+```
+
+## Contributing
+
+Contributions are welcome! Please ensure that any contributions maintain FAIR principles compliance and include appropriate documentation.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Contact
+
+**Markus Möller**  
+Julius Kühn-Institut  
+Email: markus.moeller@julius-kuehn.de
+
+## References
+
+- Beyer, F. (2025). *Publishing research code FAIR – a roadmap*. Zenodo. https://doi.org/10.5281/zenodo.14772749
+- Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*, 3, 160018. https://doi.org/10.1038/sdata.2016.18
+
+---
+
+*This repository follows the FAIR code roadmap recommendations for sustainable and reusable research software.*
