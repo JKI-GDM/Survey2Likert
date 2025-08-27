@@ -4,7 +4,7 @@
 [![R](https://img.shields.io/badge/R-%3E%3D4.0-brightgreen.svg)](https://www.r-project.org/)
 [![FAIR](https://img.shields.io/badge/FAIR-compliant-green.svg)](https://zenodo.org/records/14772749)
 
-This repository provides a **FAIR4RS-compliant R implementation** for creating clean diverging Likert plot visualizations with corrected participant calculations and integrated N/A value handling. The implementation follows the roadmap for FAIR research code publication as outlined in [Zenodo 14772749](https://zenodo.org/records/14772749).
+This repository provides a **FAIR4RS-compliant R implementation** for creating diverging Likert plot visualizations. The implementation follows the roadmap for FAIR research code publication as outlined in [Zenodo 14772749](https://zenodo.org/records/14772749).
 
 ## Repository Contents
 
