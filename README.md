@@ -158,13 +158,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contact
 
 **Markus Möller**  
-Julius Kühn Institute -- Federal Research Centre for Cultivated Plants
-Department of Digitalisation and Artificial Intelligence
-Research Data working group
-Stahnsdorfer Damm 81
-14532  Kleinmachnow
-Germany
-Email: markus.moeller@julius-kuehn.de
+Julius Kühn Institute -- Federal Research Centre for Cultivated Plants, 
+Department of Digitalisation and Artificial Intelligence,
+Research Data working group,
+Stahnsdorfer Damm 81,
+14532  Kleinmachnow,
+Germany,
+📧 markus.moeller@julius-kuehn.de
 
 ## References
 
