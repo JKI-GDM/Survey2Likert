@@ -15,7 +15,7 @@ rm(list = ls())
 cat("=== Diverging Likert Plot ===\n\n")
 
 # Choose directory
-dir <- "~/Survey2Likert/"
+dir <- "~/Survey2Likert/"#Alternative: hard-coded path
 setwd(dir)
 getwd()
 
