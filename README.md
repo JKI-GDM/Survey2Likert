@@ -8,7 +8,7 @@ This repository provides a **FAIR4RS-compliant R implementation** for creating c
 
 ## Repository Contents
 
-- **`LikertPlotR.R`**: Core R function for creating clean diverging Likert plots with enhanced participant calculation accuracy and integrated N/A support
+- **`LikertPlotR.R`**: Core R function for creating clean diverging Likert plots
 - **`Apply_LikertPlotR.R`**: Application script demonstrating batch processing of survey CSV files with automatic plot generation and participant diagnostics
 - **`INPUT/`**: Directory containing example survey data files in CSV format
 - **`LICENSE`**: MIT License file
