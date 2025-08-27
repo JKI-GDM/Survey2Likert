@@ -133,7 +133,7 @@ print(metadata)
 Please cite this software when using it in research or academic work. The repository includes a `CITATION.cff` file for easy citation:
 
 **APA Style:**
-Möller, M., & AI Assistant. (2025). *FAIR Diverging Likert Plot Function and Application Script* (Version 1.0.5) [Computer software]. https://gitea.julius-kuehn.de/markus.moeller/Survey2Likert/
+Möller, M. (2025). *FAIR Diverging Likert Plot Function and Application Script* (Version 1.0.5) [Computer software]. https://gitea.julius-kuehn.de/markus.moeller/Survey2Likert/
 
 **BibTeX:**
 ```bibtex
@@ -158,12 +158,17 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contact
 
 **Markus Möller**  
-Julius Kühn-Institut  
+Julius Kühn Institute -- Federal Research Centre for Cultivated Plants
+Department of Digitalisation and Artificial Intelligence
+Research Data working group
+Stahnsdorfer Damm 81
+14532  Kleinmachnow
+Germany
 Email: markus.moeller@julius-kuehn.de
 
 ## References
 
-- Beyer, F. (2025). *Publishing research code FAIR – a roadmap*. Zenodo. https://doi.org/10.5281/zenodo.14772749
+- Beyer, F. et al. (2025). *Publishing research code FAIR – a roadmap*. Zenodo. https://doi.org/10.5281/zenodo.14772749
 - Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*, 3, 160018. https://doi.org/10.1038/sdata.2016.18
 
 ---
