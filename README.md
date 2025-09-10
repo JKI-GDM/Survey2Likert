@@ -4,7 +4,7 @@
 [![R](https://img.shields.io/badge/R-%3E%3D4.0-brightgreen.svg)](https://www.r-project.org/)
 [![FAIR](https://img.shields.io/badge/FAIR-compliant-green.svg)](https://zenodo.org/records/14772749)
 
-This repository provides a **FAIR4RS-compliant R implementation** for creating diverging Likert plot visualizations based on a [data set](https://doi.org/10.5073/20250906-132505-0) collected in a [survey on the publication](https://ilias.julius-kuehn.de/ilias.php?baseClass=ilobjsurveygui&cmd=infoScreen&ref_id=1703) of code at the [Julius Kühn Institute (JKI)](https://www.julius-kuehn.de/). The implementation follows the roadmap for FAIR research code publication as outlined in [Zenodo 14772749](https://zenodo.org/records/14772749).
+This repository provides a **FAIR4RS-compliant R implementation** for creating diverging Likert plot visualizations based on a [data set](https://doi.org/10.5073/20250906-132505-0) collected in a [survey on the publication of code](https://ilias.julius-kuehn.de/ilias.php?baseClass=ilobjsurveygui&cmd=infoScreen&ref_id=1703) at the [Julius Kühn Institute (JKI)](https://www.julius-kuehn.de/). The implementation follows the roadmap for FAIR research code publication as outlined in [Zenodo 14772749](https://zenodo.org/records/14772749).
 
 ## Repository Contents
 
