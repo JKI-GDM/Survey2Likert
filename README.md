@@ -168,8 +168,9 @@ Germany,
 
 ## References
 
-- Beyer, F. et al. (2025). *Publishing research code FAIR – a roadmap*. Zenodo. https://doi.org/10.5281/zenodo.14772749
-- Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*, 3, 160018. https://doi.org/10.1038/sdata.2016.18
+- Beyer, F. et al. (2025). *Publishing research code FAIR - a roadmap*. DOI: [10.5281/zenodo.14772749](https://doi.org/10.5281/zenodo.14772749)
+- Möller, M. (2025). *Results of an internal survey on the publication of code at the JKI*. [https://doi.org/10.5073/20250906-132505-0](https://doi.org/10.5073/20250906-132505-0)
+- Wilkinson, M.D. et al. (2016). *The FAIR Guiding Principles for scientific data management and stewardship*. Scientific Data 3, 160018. DOI: [10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
 
 ---
 
