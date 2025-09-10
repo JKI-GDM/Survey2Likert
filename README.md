@@ -1,4 +1,4 @@
-# FAIR Diverging Likert Plot Function & Application
+# Survey2LikertPlot
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![R](https://img.shields.io/badge/R-%3E%3D4.0-brightgreen.svg)](https://www.r-project.org/)
