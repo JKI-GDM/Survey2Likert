@@ -4,7 +4,7 @@
 [![R](https://img.shields.io/badge/R-%3E%3D4.0-brightgreen.svg)](https://www.r-project.org/)
 [![FAIR](https://img.shields.io/badge/FAIR-compliant-green.svg)](https://zenodo.org/records/14772749)
 
-This repository provides a **FAIR4RS-compliant R function** for creating diverging Likert plot visualizations based on a [data set](https://doi.org/10.5073/20250906-132505-0) collected in a [survey on the publication of code](https://ilias.julius-kuehn.de/ilias.php?baseClass=ilobjsurveygui&cmd=infoScreen&ref_id=1703) at the [Julius Kühn Institute (JKI)](https://www.julius-kuehn.de/). The implementation follows the roadmap for FAIR research code publication as outlined in [Beyer et al. (2025)](https://zenodo.org/records/14772749).
+This repository provides a **FAIR-compliant R function for creating diverging Likert plot visualizations** for creating diverging Likert plot visualizations based on a [data set](https://doi.org/10.5073/20250906-132505-0) collected in a [survey on the publication of code](https://ilias.julius-kuehn.de/ilias.php?baseClass=ilobjsurveygui&cmd=infoScreen&ref_id=1703) at the [Julius Kühn Institute (JKI)](https://www.julius-kuehn.de/). The function implements **FAIR principles** (Findable, Accessible, Interoperable, Reusable) throughout its design (Barker et al., 2022), following the roadmap outlined in "[Publishing research code FAIR - a roadmap](https://doi.org/10.5281/zenodo.14772749)" (Beyer et al., 2025).
 
 ## Repository Contents
 
@@ -168,9 +168,9 @@ Germany,
 
 ## References
 
+- Barker, M., Chue Hong, N.P., Katz, D.S., Lamprecht, A.-L., Martinez-Ortiz, C., Psomopoulos, F., Harrow, J., Castro, L.J., Gruenpeter, M., Martinez, P.A., Honeyman, T. (2022). *Introducing the FAIR Principles for research software*. Sci Data 9, 622. [https://doi.org/10.1038/s41597-022-01710-x](https://doi.org/10.1038/s41597-022-01710-x)
 - Beyer, F. et al. (2025). *Publishing research code FAIR - a roadmap*. DOI: [10.5281/zenodo.14772749](https://doi.org/10.5281/zenodo.14772749)
 - Möller, M. (2025). *Results of an internal survey on the publication of code at the JKI*. [https://doi.org/10.5073/20250906-132505-0](https://doi.org/10.5073/20250906-132505-0)
-- Wilkinson, M.D. et al. (2016). *The FAIR Guiding Principles for scientific data management and stewardship*. Scientific Data 3, 160018. DOI: [10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
 
 ---
 
