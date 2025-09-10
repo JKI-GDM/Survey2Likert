@@ -139,7 +139,7 @@ Möller, M. (2025). *FAIR Diverging Likert Plot Function and Application Script*
 ```bibtex
 @software{moeller_fair_2025,
   author = {Möller, Markus},
-  title = {{Survey2LikertPlot}},
+  title = {{Survey2LikertPlot: FAIR-compliant R function for creating diverging Likert plot visualizations}},
   url = {https://gitea.julius-kuehn.de/markus.moeller/Survey2Likert/},
   version = {1.0.5},
   date = {2025-08-22},
